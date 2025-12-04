@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "K:\\Unity_Pro\\Vamp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|k:\\unity_pro\\vamp\\assets\\script\\spritecircledrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\spritecircledrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\enemycretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemycretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\bulletcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\bulletcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\bulletmissile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\bulletmissile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\scoreable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scoreable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\enemymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\bulletmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\bulletmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|K:\\Unity_Pro\\Vamp\\assets\\script\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1314EB59-7DDA-5928-E464-8601052EAE73}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d375ef0d-9946-4920-bae8-e432ebc42c55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpriteCircleDrawer.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\SpriteCircleDrawer.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SpriteCircleDrawer.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\SpriteCircleDrawer.cs",
+              "RelativeToolTip": "Assets\\Script\\SpriteCircleDrawer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:44:13.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyCretor.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\EnemyCretor.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EnemyCretor.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\EnemyCretor.cs",
+              "RelativeToolTip": "Assets\\Script\\EnemyCretor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:36:06.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BulletCreator.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletCreator.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BulletCreator.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletCreator.cs",
+              "RelativeToolTip": "Assets\\Script\\BulletCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:36:01.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Scoreable.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\Scoreable.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scoreable.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\Scoreable.cs",
+              "RelativeToolTip": "Assets\\Script\\Scoreable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:21:08.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerManager.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\PlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerManager.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\PlayerManager.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerManager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:13:20.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LevelManager.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LevelManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:11:39.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameManager.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameManager.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwFYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:15:32.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BulletMissile.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletMissile.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BulletMissile.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletMissile.cs",
+              "RelativeToolTip": "Assets\\Script\\BulletMissile.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:09:10.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnemyMove.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\EnemyMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EnemyMove.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\EnemyMove.cs",
+              "RelativeToolTip": "Assets\\Script\\EnemyMove.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:26:19.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Attack.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\Attack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Attack.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\Attack.cs",
+              "RelativeToolTip": "Assets\\Script\\Attack.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:25:07.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CameraFollow.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\Script\\CameraFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:12:39.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BulletMove.cs",
+              "DocumentMoniker": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BulletMove.cs",
+              "ToolTip": "K:\\Unity_Pro\\Vamp\\Assets\\Script\\BulletMove.cs",
+              "RelativeToolTip": "Assets\\Script\\BulletMove.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwBIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:12:23.664Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
